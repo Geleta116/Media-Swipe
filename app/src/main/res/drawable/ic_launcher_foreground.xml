@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two photo cards, the top one tilted as if being swiped; inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- back card -->
+    <path
+        android:fillColor="#FF64748B"
+        android:pathData="M40,32h24a4,4 0 0 1 4,4v34a4,4 0 0 1 -4,4h-24a4,4 0 0 1 -4,-4v-34a4,4 0 0 1 4,-4z" />
+    <group
+        android:pivotX="54"
+        android:pivotY="76"
+        android:rotation="14">
+        <!-- front card -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M42,34h24a4,4 0 0 1 4,4v34a4,4 0 0 1 -4,4h-24a4,4 0 0 1 -4,-4v-34a4,4 0 0 1 4,-4z" />
+        <!-- mountain -->
+        <path
+            android:fillColor="#FF0EA5E9"
+            android:pathData="M42,64l9,-10l7,7l4,-4l8,9v6a4,4 0 0 1 -4,4h-24a4,4 0 0 1 -4,-4z" />
+        <!-- sun -->
+        <path
+            android:fillColor="#FFF59E0B"
+            android:pathData="M60,45m-3.5,0a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0" />
+    </group>
+</vector>
